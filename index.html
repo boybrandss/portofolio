@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en" class="font-poppins">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Link to Tailwindcss -->
+    <link rel="stylesheet" href="src/css/source.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <title>Rhoma rajani Saragih | Dev</title>
+    <link rel="icon" href="./public/assets/images/logo.png">
+</head>
+<body class="bg-blue-50 relative">
+
+    <header id="navigation" class="fixed flex items-center w-[calc(100%-1rem)] sm:w-[calc(100%-2rem)] justify-between border border-black
+        px-3 sm:px-4 py-2 rounded-full -translate-x-1/2 left-1/2 max-w-4xl top-3 bg-black gap-2 sm:gap-10 z-50">
+
+        <!-- 3. Ganti 'shrink-0' menjadi 'min-w-0' agar teks bisa menyesuaikan jika layar sangat sempit (320px) -->
+        <div id="logo" class="flex items-center gap-1.5 cursor-pointer min-w-0">
+            <a href="#home" class="text-white font-semibold shrink-0">
+                <img src="public/assets/images/logo.png" alt="Logo" class="h-9 sm:h-10">
+            </a>
+        
+            <div class="*:text-white sm:hidden leading-4 min-w-0">
+                <p class="font-bold text-[13px] truncate">Rhoma rajani Saragih</p>
+                <p class="text-[10px] truncate font-poppins sm:font-extrabold font-normal">Web Developer</p>
+            </div>
+        </div>
+
+        <nav aria-label="Main" class="hidden sm:block">
+            <ul id="nav" class="relative flex items-center justify-evenly gap-2 rounded-full border border-transparent bg-blue-50 p-1 transition-colors duration-300 hover:border-black flex-1 *:sm:text-[13px]">
+
+                <!-- indikator yang meluncur -->
+                <span id="nav-indicator" aria-hidden="true"
+                    class="pointer-events-none absolute left-0 top-0 rounded-full bg-black opacity-0"></span>
+
+                <li><a href="#home"       class="nav-link relative z-10 block cursor-pointer rounded-full px-4 py-1 font-medium text-black transition-colors duration-300 active:scale-95" aria-current="page">Home</a></li>
+                <li><a href="#about"      class="nav-link relative z-10 block cursor-pointer rounded-full px-4 py-1 font-medium text-black transition-colors duration-300 active:scale-95">About</a></li>
+                <li><a href="#portfolio"  class="nav-link relative z-10 block cursor-pointer rounded-full px-4 py-1 font-medium text-black transition-colors duration-300 active:scale-95">Portfolio</a></li>
+                <li><a href="#experience" class="nav-link relative z-10 block cursor-pointer rounded-full px-4 py-1 font-medium text-black transition-colors duration-300 active:scale-95">Experience</a></li>
+                <li><a href="#contact"    class="nav-link relative z-10 block cursor-pointer rounded-full px-4 py-1 font-medium text-black transition-colors duration-300 active:scale-95">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div id="control" class="sm:block hidden shrink-0 relative border-black">
+            <input type="checkbox" id="changeThemeBtn" class="absolute w-full h-full opacity-0 cursor-pointer">
+            
+            <div class="flex items-center gap-4 bg-zinc-800 px-2 py-1 rounded-full border border-zinc-100">
+                <img src="./public/assets/icons/sun.svg" alt="" class="bg-white rounded-full p-1">
+                <img src="./public/assets/icons/moon-white.svg" alt="">
+            </div>
+        </div>
+        
+        <!-- 5. Beri 'shrink-0' di tombol menu agar bentuk bulatnya tetap presisi dan tidak gepeng -->
+        <div id="bar-menu-wrapper" class="block sm:hidden p-3 bg-zinc-800 rounded-full relative shrink-0">
+            <div class="w-[13px] h-[13px] flex flex-col justify-between items-center">
+                <div id="top-bar" class="bar-menu bg-white h-[2.5px] w-full rounded-full transition-all duration-300 origin-center"></div>
+                <div id="middle-bar" class="bar-menu bg-white h-[2.5px] w-full rounded-full transition-all duration-300"></div>
+                <div id="bottom-bar" class="bar-menu bg-white h-[2.5px] w-full rounded-full transition-all duration-300 origin-center"></div>
+            </div>
+            
+            <input type="checkbox" id="menu-toggle" class="top-0 left-0 w-full h-full opacity-0 absolute cursor-pointer">
+        </div>
+
+        <ul id="nav-small-screen" class="opacity-0 sm:hidden flex flex-col items-start absolute justify-evenly p-2 gap-1 border border-transparent bg-black transition-all duration-300 
+            hover:border-black right-0 top-full mt-3 mr-1 w-[180px] rounded-2xl before:content-[''] before:absolute before:-top-[5px] before:right-5
+            before:w-3 before:h-3 before:rotate-45 before:bg-black before:border-t before:border-l before:border-black">
+            
+            <li class="w-full">
+                <a href="#home" class="flex items-center gap-2 hover:bg-zinc-800 w-full rounded-md pl-2 py-1 transition-all duration-300 cursor-pointer">
+                    <img src="./public/assets/icons/home.svg" alt="">
+                    <span class="nav-link relative z-10 block rounded-full py-1 font-medium text-slate-200 transition-colors text-[13px] duration-300 active:scale-95" aria-current="page">Home</span>
+                </a>
+            </li>
+            <li class="w-full">
+                <a href="#about" class="flex items-center gap-2 hover:bg-zinc-800 w-full rounded-md pl-2 py-1 transition-all duration-300 cursor-pointer">
+                    <img src="./public/assets/icons/about.svg" alt="">
+                    <span class="nav-link relative z-10 block rounded-full py-1 font-medium text-slate-200 transition-colors text-[13px] duration-300 active:scale-95">About</span>
+                </a>
+            </li>
+            <li class="w-full">
+                <a href="#portfolio" class="flex items-center gap-2 hover:bg-zinc-800 w-full rounded-md pl-2 py-1 transition-all duration-300 cursor-pointer">
+                    <img src="./public/assets/icons/portofolio.svg" alt="">
+                    <span class="nav-link relative z-10 block rounded-full py-1 font-medium text-slate-200 transition-colors text-[13px] duration-300 active:scale-95">Portfolio</span>
+                </a>
+            </li>
+            <li class="w-full">
+                <a href="#experience" class="flex items-center gap-2 hover:bg-zinc-800 w-full rounded-md pl-2 py-1 transition-all duration-300 cursor-pointer">
+                    <img src="./public/assets/icons/experience.svg" alt="">
+                    <span class="nav-link relative z-10 block rounded-full py-1 font-medium text-slate-200 transition-colors text-[13px] duration-300 active:scale-95">Experience</span>
+                </a>
+            </li>
+            <li class="w-full">
+                <a href="#contact" class="flex items-center gap-2 hover:bg-zinc-800 w-full rounded-md pl-2 py-1 transition-all duration-300 cursor-pointer">
+                    <img src="./public/assets/icons/contact.svg" alt="">
+                    <span class="nav-link relative z-10 block rounded-full py-1 font-medium text-slate-200 transition-colors text-[13px] duration-300 active:scale-95">Contact</span>
+                </a>
+            </li>
+        </ul>
+
+    </header>
+
+
+    <main id="main-content" class="relative z-10 grid sm:grid-cols-4 sm:grid-rows-3 grid-flow-col sm:grid-flow-row grid-cols-1 grid-rows-1  pt-[83px] px-5 h-[100vh]">
+
+        <div class="absolute inset-0 -z-10 pointer-events-none" aria-hidden="true">
+            <div class="grid-lines absolute inset-0"></div>
+            <div id="grid-active" class="grid-lines-active absolute inset-0 opacity-0 transition-opacity duration-300"></div>
+        </div>
+
+        <section class="hidden pl-3 row-span-3 col-span-1 sm:flex flex-col gap-4 justify-center">
+            <p class="sm:block font-semibold text-xl">&ldquo;I'm a student of information system study program, in Malikussaleh University, 
+                Lhokseumawe City, Aceh, Indonesia.</p>
+            <ul class="hidden sm:flex items-center gap-3">
+                <li class="p-2 bg-blue-600 rounded-full"><a href=""><img src="./public/assets/icons/linkedin.svg" alt=""></a></li>
+                <li class="p-2 bg-red-600 rounded-full"><a href=""><img src="./public/assets/icons/instagram.svg" alt=""></a></li>
+                <li class="p-2 bg-yellow-500 rounded-full"><a href=""><img src="./public/assets/icons/email.svg" alt=""></a></li>
+                <li class="p-2 bg-gray-900 rounded-full"><a href=""><img src="./public/assets/icons/github.svg" alt=""></a></li>
+            </ul>
+        </section>
+
+        <section class="sm:row-span-3 sm:col-span-2 flex flex-col min-h-0">
+
+            <div id="heading" class="shrink-0 flex flex-col items-center relative z-0">
+                <span class="py-0.5 px-5 sm:py-1 rounded-full outline outline-black mb-4 bg-blue-50">Hello World! &#128075</span>
+                <div>
+                    <div class="leading-none flex flex-col items-center">
+                        <h1 class="text-4xl sm:text-[3.7vw] font-extrabold font-poppins sm:font-urbanist">I'm <span class="text-orange-600">Rhoma,</span></h1>
+                        <h1 class="text-4xl sm:text-[3.7vw] font-extrabold sm:font-extrabold font-poppins tracking-normal sm:tracking-widest sm:font-urbanist"><span id="typeWriter">Web Developer . . .</span></h1>
+                    </div>
+                    <div class="flex items-center sm:hidden gap-4 justify-center">
+                        <a href="" class="rounded-full shadow shadow-zinc-500 outline outline-zinc-600 p-1 bg-zinc-900"><img src="./public/assets/icons/instagram.svg" alt=""></a>
+                        <a href="" class="rounded-full shadow shadow-zinc-500 outline outline-zinc-600 p-1 bg-zinc-900"><img src="./public/assets/icons/linkedin.svg" alt=""></a>
+                        <a href="" class="rounded-full shadow shadow-zinc-500 outline outline-zinc-600 p-1 bg-zinc-900"><img src="./public/assets/icons/email.svg" alt=""></a>
+                        <a href="" class="rounded-full shadow shadow-zinc-500 outline outline-zinc-600 p-1 bg-zinc-900"><img src="./public/assets/icons/github.svg" alt=""></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="relative z-10 flex-1 min-h-0 flex justify-center -mt-[2.5vw]">
+                <svg viewBox="22 20 138 156" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"
+                    class="hidden sm:block absolute bottom-0 left-1/2 -translate-x-1/2 z-0 h-[85%] w-auto fill-orange-700">
+                    <path d="M41.1,-60.8C50.4,-49.8,53.1,-34,54.7,-20C56.2,-6,56.5,6.2,56.9,22.7C57.3,39.1,57.9,59.8,48.5,68.3C39,76.8,19.5,73.1,2.3,70C-14.9,66.8,-29.8,64.1,-42.5,56.7C-55.2,49.2,-65.7,37,-70.7,22.7C-75.7,8.4,-75.3,-8,-69.8,-22.1C-64.4,-36.2,-53.9,-48,-41.5,-58C-29,-68,-14.5,-76.2,0.7,-77.2C15.9,-78.2,31.8,-71.9,41.1,-60.8Z"
+                        transform="translate(100 100)" />
+                </svg>
+
+                <img src="./public/assets/images/me.png" alt="Profile" class="max-w-full relative z-10 h-full w-auto object-contain object-bottom">
+            
+                <div class="absolute px-[24px] flex items-center gap-1.5 z-20 bottom-[80px]">
+                    <a href="" class="rounded-full px-2 sm:px-4 py-2 border-2 sm:border-3 bg-orange-500 text-white flex items-center gap-2 text-xs sm:text-base">Download CV <img id="download-cvicon" src="./public/assets/icons/download-lg.svg" alt=""></a>
+                    <a href="" class="rounded-full px-2 sm:px-4 py-2 border-2 sm:border-3 bg-slate-100 text-xs sm:text-base border-white">Hire me now</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="hidden row-span-3 col-span-1 sm:flex flex-col justify-center gap-3">
+            <div class="flex items-center gap-6">
+                <img src="./public/assets/icons/star.svg" alt="">
+                <img src="./public/assets/icons/star.svg" alt="">
+                <img src="./public/assets/icons/star.svg" alt="">
+                <img src="./public/assets/icons/star.svg" alt="">
+                <img src="./public/assets/icons/star.svg" alt="">
+            </div>
+            <h2 class="text-slate-900 font-semibold text-2xl">1 Years Experience as <br> web 
+                <span class="bg-orange-400 px-3 rounded-sm text-slate-100">developer</span> !</h2>
+        </section>
+    
+        <div class="w-full py-6 absolute bottom-0 bg-blue-50 z-20 backdrop-blur-md mask-linear-to-b mask-linear-from-black mask-linear-to-transparent"></div>
+    </main>
+
+
+    <div class="pt-4 sm:pt-0 gap-3 sm:gap-0 px-4 sm:px-0 grid grid-cols-1 grid-rows-2 sm:grid-cols-2 sm:grid-rows-1 min-h-[100vh] max-h-[100vh] bg-blue-50">
+
+        <section class="row-span-1 sm:col-span-1 flex flex-col items-center justify-center order-2 sm:order-1 sm:shadow-none rounded-2xl sm:rounded-none mt-8 sm:mt-0">
+
+            <div id="image-wrapper" class="w-full h-full sm:h-[55%] sm:w-[60%] shadow shadow-black rounded-3xl relative flex justify-center bg-blue-900">
+
+                <img src="./public/assets/images/about-me.png" alt="Profile-foto" class="absolute bottom-0 h-[125%]
+                object-contain w-auto">
+            
+            </div>
+
+        </section>
+
+        <!-- Bagian Teks: order-1 di mobile (atas), sm:order-2 di layar besar (kanan) -->
+        <section class="row-span-1 sm:col-span-1 flex flex-col justify-center order-1 sm:order-2 px-6 sm:px-0 shadow shadow-black rounded-2xl sm:shadow-none">
+
+            <div class="flex flex-col gap-4 sm:gap-8">
+                <div class="flex flex-col gap-1 leading-none">
+                    <span class="font-extrabold text-sm sm:text-[1.5vw] bg-blue-900 px-2 py-1 max-w-max rounded-md text-slate-100">Hello &#128075, I'm</span>
+                    <h1 class="font-extrabold text-3xl sm:text-[3.75vw]">rhomasaragih_</h1>
+
+                    <h2 class="font-extrabold text-base sm:text-[1.8vw] -rotate-2 bg-blue-900 max-w-max py-1 rounded-lg px-2 text-slate-100 after:content-[''] 
+                    after:inline-block after:h-9 after:w-9 after:bg-[url('../../public/assets/icons/pointer.svg')] 
+                    after:absolute after:-bottom-6 after:-rotate-[20deg] after:mask-no-repeat after:drop-shadow-[0_0_2px_#ffff]">Web Developer</h2>
+                </div>
+
+                <div class="sm:*:max-w-[60%]">
+                    <p class="text-sm sm:text-base">An individual with an interest in <b>technology, software, coding</b>, and the like. 
+                        I am also a student in the Information Systems study program at Malikussaleh University. 
+                        Currently, I am focused on developing <b>a Deep Learning </b> project and implementing it as a Digital Twin.</p>
+                </div>
+            </div>
+            
+        </section>
+
+    </div>
+    
+    <script src="src/js/script.js" type="module"></script>
+</body>
+</html>
